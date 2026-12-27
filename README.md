@@ -1,4 +1,9 @@
-# Maxime GREGOIRE
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/name-dark.svg" />
+    <img src="assets/name-light.svg" alt="Maxime GREGOIRE" width="500" />
+  </picture>
+</h1>
 
 Technical project manager and developer in Lyon, France.<br />
 I scope the need, coordinate the work, and write the code.
